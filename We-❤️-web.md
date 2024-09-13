@@ -3,4 +3,5 @@ Vasilis was eerst een kunstenaar en deed dingen met glas en hout, maar dit kostt
 
 Hij heeft allerlei willekeurige sites laten zien.
 2010 - Lettertypen waren eigenlijk vectors, waardoor je door tekst een soort kunst kon maken.  
-2016 - Sticky was nieuw en hij vond het leuk om hier mee te expirimenteren.
+2016 - Sticky was nieuw en hij vond het leuk om hier mee te experimenteren.
+2018 - Binary klok gemaakt, om te ontdekken hoe animaties werken met CSS.
