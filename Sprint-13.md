@@ -4,14 +4,14 @@
 
 
 ***
-## Leervragen
+## Leervragen ❓
 * 
 *
 *
 
 ***
-## Weekoverzicht
-### Week 1
+## Weekoverzicht 📅
+### Week 1 1️⃣
 #### Maandag:
 
 #### Dinsdag:
@@ -22,7 +22,7 @@
 
 #### Vrijdag:
 
-### Week 2
+### Week 2 2️⃣
 
 #### Maandag:
 
@@ -34,7 +34,7 @@
 
 #### Vrijdag:
 
-### Week 3
+### Week 3 3️⃣
 
 #### Maandag:
 
