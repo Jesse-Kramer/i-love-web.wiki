@@ -1,6 +1,7 @@
 # Learning Journal
 ## TomTom 🗺️🚗
-
+* [Leervragen](https://github.com/Jesse-Kramer/i-love-web/wiki/Sprint-13#leervragen-)
+* [Weekoverzicht](https://github.com/Jesse-Kramer/i-love-web/wiki/Sprint-13#weekoverzicht-)
 
 
 ***
