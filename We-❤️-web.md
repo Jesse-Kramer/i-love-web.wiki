@@ -13,3 +13,6 @@ Voeg gewoon gekke dingen toe aan je site!
 Als je kunst maakt via HTML/CSS vergeet dan geen alt toe te voegen voor mensen die blind zijn.
 
 Vergeet geen aria-labels toe te voegen. Ook het gebruik van FontAwesome is niet handig. Dit wordt namelijk gekoppeld aan een lettertypen waardoor je bijvoorbeeld “Q” hoort bij een icon.
+
+
+“Maak vette dingen!, maar vergeet gewoon de aria-labels niet”
