@@ -66,11 +66,21 @@ Na de sessie hebben we feedback gekregen, waaronder:
 ### Week 3 3️⃣
 
 #### Maandag:
+Vandaag heb ik samen met **Patrick** gewerkt aan het bouwen van de **person page**. Dit is de pagina waar de details van een persoon worden weergegeven, inclusief de bijbehorende informatie uit de database. We hebben de basisstructuur opgezet en alles goed gekoppeld.
+- [Commit: Person page](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/commit/a0e59ab46d75247c8995a4b9d5fc2af9b4b1ca33)
+- [Commit: Verdere aanpassingen person page](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/commit/d1d188e384d32f8c79b090ac744277a70fae58e1)
 
 #### Dinsdag:
+Vandaag heb ik gewerkt aan mijn **profielkaartje** voor een ander project. Het kaartje bevat informatie over mij en is opgemaakt met behulp van SvelteKit.
+- [Profielkaart project](https://github.com/Jesse-Kramer/your-tribe-for-life-profile-card)
 
 #### Woensdag:
+Samen met **Patrick** hebben we vandaag wat tests uitgevoerd om ervoor te zorgen dat alles in de applicatie goed werkt. Daarnaast hebben we de **README**-file van ons project bijgewerkt met belangrijke informatie over de installatie en het gebruik van de applicatie.
+- [Issue: Testen van de applicatie](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues/30)
+- [Issue: README ingevuld](https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues/24)
 
 #### Donderdag:
+Vandaag heb ik verder gewerkt aan mijn **profielkaartje** en wat extra functionaliteiten toegevoegd.
+- [Profile card project](https://github.com/Jesse-Kramer/your-tribe-for-life-profile-card)
 
 #### Vrijdag:
