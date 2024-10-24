@@ -8,11 +8,21 @@ Hij heeft allerlei willekeurige sites laten zien.
 
 Voeg gewoon gekke dingen toe aan je site!
 
-***
 ## Toegankelijkheid
 Als je kunst maakt via HTML/CSS vergeet dan geen alt toe te voegen voor mensen die blind zijn.
 
 Vergeet geen aria-labels toe te voegen. Ook het gebruik van FontAwesome is niet handig. Dit wordt namelijk gekoppeld aan een lettertypen waardoor je bijvoorbeeld “Q” hoort bij een icon.
 
-
 “Maak vette dingen!, maar vergeet gewoon de aria-labels niet”
+
+***
+# Dion Pieters - 18-10-2024
+Dion vertelde dat hij lang heeft getwijfeld over zijn portfolio site. Hij wist niet precies wat hij wilde. Als hij iets had gemaakt dan wilde hij het weer anders. Zo bleef het eigenlijk doorgaan. 
+
+Dion heeft gewerkt voor:
+* Spotifty
+* -
+* - 
+* -
+
+Hij wilde een portfolio met animaties, anders werd het te saai.
